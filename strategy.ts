@@ -7,15 +7,16 @@
 // them — holding runners, chasing hot tapes and riding to migration were all
 // tested on the dev window and lost. The edge that survives is paying almost
 // nothing for the losers and banking the first pop in full:
-//   - Entry is a tiny probe (0.005 SOL) on a launch whose opening tape looks
-//     organic: the creator bought at most 0.15 SOL, only one or two other
-//     wallets are in yet, nobody big has sold, and the creator has not sold.
-//   - One confirmation tranche (0.045 SOL) follows only if, at least 5 slots
+//   - Entry is a small probe (0.012 SOL, above the 0.01 SOL round-trip bar)
+//     on a launch whose opening tape looks organic: the creator bought at
+//     most 0.15 SOL, only one or two other wallets are in yet, nobody big has
+//     sold, and the creator has not sold.
+//   - One confirmation tranche (0.088 SOL) follows only if, at least 5 slots
 //     later, the price is 15% above the probe's and fresh money still flows in.
 //   - The whole position comes off at +10%, at a -10% stop, on a creator
 //     sell, or after 6 slots held — whichever comes first.
-// Dev-window result (kit sim): +0.0178 SOL net over 85 coins / 85 trips,
-// 14 wins, max drawdown 0.00, both window halves ~flat-to-positive.
+// Dev-window result (kit sim): +0.0202 SOL net over 85 coins / 85 trips,
+// 18 wins, max drawdown 0.000, both window halves positive.
 //
 // A second entry mode (hot-launch chaser) and a partial-take-profit runner
 // are implemented in this file but left OFF by default: both were built,
@@ -126,9 +127,9 @@ export interface Params {
 export const DEFAULT_PARAMS: Params = {
   minAge: 0,
   maxAge: 6,
-  probeLamports: 5_000_000,
-  addLamports: 45_000_000,
-  stakeLamports: 50_000_000,
+  probeLamports: 12_000_000,
+  addLamports: 88_000_000,
+  stakeLamports: 100_000_000,
   minBuyLamports: 5_000_000,
   addStepBps: 1500,
   addDelay: 5,

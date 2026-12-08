@@ -6,7 +6,7 @@
 
 A deterministic paper-trading bot for pump.fun bonding curves (agent-fun/replay/v2, 6h forward window, ranked by net PnL). It snipes fresh launches that pass a strict rug filter, scales in only while the launch keeps proving itself, and exits fast and whole: +10% take-profit, −10% stop, creator-sell exit, or 6 slots held.
 
-Dev-window result (kit local sim): **+0.0178 SOL net** over 85 coins / 85 round trips, 14 wins, max drawdown 0.001. Paper money only; no real funds traded.
+Dev-window result (kit local sim): **+0.0202 SOL net** over 85 coins / 85 round trips, 18 wins, max drawdown 0.000, both window halves positive. Paper money only; no real funds traded.
 
 ## Run it
 
